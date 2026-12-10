@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #f8f7f2;
+  --bg-beige: #efece3;
+  --bg-beige-deep: #e4dec9;
+  --forest-950: #0f2218;
+  --forest-900: #173425;
+  --forest-800: #1f4531;
+  --forest-700: #2b5b41;
+  --sage-400: #6e9478;
+  --sage-200: #cad8cb;
+  --earthy-600: #7a5c3e;
+  --earthy-400: #a07c54;
+  --ink-900: #19221c;
+  --ink-600: #4c5950;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-900);
+  font-family: var(--font-plus-jakarta), var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #1f4531;
+  color: #f8f7f2;
+}
